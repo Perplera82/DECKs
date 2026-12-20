@@ -1,0 +1,1696 @@
+{
+  "catalogVersion": 1,
+  "sets": [
+    {
+      "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w",
+      "game_id": "dragon-ball",
+      "code": "DRAGON",
+      "release_date": "2026-12-16",
+      "names": {
+        "pt-PT": "Dragon Ball z - Serie 1",
+        "en": "Dragon Ball z - Serie 1"
+      },
+      "cards": [
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0001",
+          "card_number": "001/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#001/120",
+            "en": "#001/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/01.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0002",
+          "card_number": "002/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#002/120",
+            "en": "#002/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/02.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0003",
+          "card_number": "003/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#003/120",
+            "en": "#003/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/03.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0004",
+          "card_number": "004/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#004/120",
+            "en": "#004/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/04.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0005",
+          "card_number": "005/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#005/120",
+            "en": "#005/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/05.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0006",
+          "card_number": "006/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#006/120",
+            "en": "#006/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/06.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0007",
+          "card_number": "007/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#007/120",
+            "en": "#007/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/07.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0008",
+          "card_number": "008/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#008/120",
+            "en": "#008/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/08.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0009",
+          "card_number": "009/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#009/120",
+            "en": "#009/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/09.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0010",
+          "card_number": "010/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#010/120",
+            "en": "#010/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/010.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0011",
+          "card_number": "011/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#011/120",
+            "en": "#011/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/11.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0012",
+          "card_number": "012/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#012/120",
+            "en": "#012/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/12.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0013",
+          "card_number": "013/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#013/120",
+            "en": "#013/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/13.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0014",
+          "card_number": "014/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#014/120",
+            "en": "#014/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/14.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0015",
+          "card_number": "015/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#015/120",
+            "en": "#015/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/15.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0016",
+          "card_number": "016/120",
+          "rarity_key": "uncommon",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#016/120",
+            "en": "#016/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/16.jpeg?raw=true",
+          "market_price": 1.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0017",
+          "card_number": "017/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#017/120",
+            "en": "#017/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/17.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0018",
+          "card_number": "018/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#018/120",
+            "en": "#018/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/18.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0019",
+          "card_number": "019/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#019/120",
+            "en": "#019/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/19.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0020",
+          "card_number": "020/120",
+          "rarity_key": "uncommon",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#020/120",
+            "en": "#020/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/20.jpeg?raw=true",
+          "market_price": 1.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0021",
+          "card_number": "021/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#021/120",
+            "en": "#021/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/21.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0022",
+          "card_number": "022/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#022/120",
+            "en": "#022/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/22.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0023",
+          "card_number": "023/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#023/120",
+            "en": "#023/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/23.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0024",
+          "card_number": "024/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#024/120",
+            "en": "#024/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/24.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0025",
+          "card_number": "025/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#025/120",
+            "en": "#025/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/25.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0026",
+          "card_number": "026/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#026/120",
+            "en": "#026/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/26.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0027",
+          "card_number": "027/120",
+          "rarity_key": "uncommon",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#027/120",
+            "en": "#027/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/27.jpeg?raw=true",
+          "market_price": 1.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0028",
+          "card_number": "028/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#028/120",
+            "en": "#028/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/28.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0029",
+          "card_number": "029/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#029/120",
+            "en": "#029/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/29.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0030",
+          "card_number": "030/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#030/120",
+            "en": "#030/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/30.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0031",
+          "card_number": "031/120",
+          "rarity_key": "uncommon",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#031/120",
+            "en": "#031/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/31.jpeg?raw=true",
+          "market_price": 1.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0032",
+          "card_number": "032/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#032/120",
+            "en": "#032/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/32.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0033",
+          "card_number": "033/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#033/120",
+            "en": "#033/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/33.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0034",
+          "card_number": "034/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#034/120",
+            "en": "#034/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/34.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0035",
+          "card_number": "035/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#035/120",
+            "en": "#035/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/35.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0036",
+          "card_number": "036/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#036/120",
+            "en": "#036/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/36.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0037",
+          "card_number": "037/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#037/120",
+            "en": "#037/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/37.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0038",
+          "card_number": "038/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#038/120",
+            "en": "#038/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/38.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0039",
+          "card_number": "039/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#039/120",
+            "en": "#039/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/39.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0040",
+          "card_number": "040/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#040/120",
+            "en": "#040/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/40.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0041",
+          "card_number": "041/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#041/120",
+            "en": "#041/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/41.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0042",
+          "card_number": "042/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#042/120",
+            "en": "#042/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/42.jpeg?raw=true",
+          "market_price": 1.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0043",
+          "card_number": "043/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#043/120",
+            "en": "#043/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/43.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0044",
+          "card_number": "044/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#044/120",
+            "en": "#044/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/44.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0045",
+          "card_number": "045/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#045/120",
+            "en": "#045/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/45.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0046",
+          "card_number": "046/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#046/120",
+            "en": "#046/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/46.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0047",
+          "card_number": "047/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#047/120",
+            "en": "#047/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/47.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0048",
+          "card_number": "048/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#048/120",
+            "en": "#048/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/48.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0049",
+          "card_number": "049/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#049/120",
+            "en": "#049/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/49.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0050",
+          "card_number": "050/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#050/120",
+            "en": "#050/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/50.jpeg?raw=true",
+          "market_price": 1.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0051",
+          "card_number": "051/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#051/120",
+            "en": "#051/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/51.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0052",
+          "card_number": "052/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#052/120",
+            "en": "#052/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/52.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0053",
+          "card_number": "053/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#053/120",
+            "en": "#053/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/53.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0054",
+          "card_number": "054/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#054/120",
+            "en": "#054/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/54.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0055",
+          "card_number": "055/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#055/120",
+            "en": "#055/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/55.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0056",
+          "card_number": "056/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#056/120",
+            "en": "#056/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/56.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0057",
+          "card_number": "057/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#057/120",
+            "en": "#057/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/57.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0058",
+          "card_number": "058/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#058/120",
+            "en": "#058/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/58.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0059",
+          "card_number": "059/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#059/120",
+            "en": "#059/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/59.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0060",
+          "card_number": "060/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#060/120",
+            "en": "#060/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/60.jpeg?raw=true",
+          "market_price": 1.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0061",
+          "card_number": "061/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#061/120",
+            "en": "#061/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/61.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0062",
+          "card_number": "062/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#062/120",
+            "en": "#062/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/62.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0063",
+          "card_number": "063/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#063/120",
+            "en": "#063/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/63.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0064",
+          "card_number": "064/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#064/120",
+            "en": "#064/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/64.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0065",
+          "card_number": "065/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#065/120",
+            "en": "#065/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/65.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0066",
+          "card_number": "066/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#066/120",
+            "en": "#066/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/66.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0067",
+          "card_number": "067/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#067/120",
+            "en": "#067/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/67.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0068",
+          "card_number": "068/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#068/120",
+            "en": "#068/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/68.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0069",
+          "card_number": "069/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#069/120",
+            "en": "#069/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/69.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0070",
+          "card_number": "070/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#070/120",
+            "en": "#070/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/70.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0071",
+          "card_number": "071/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#071/120",
+            "en": "#071/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/71.jpeg?raw=true",
+          "market_price": 1.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0072",
+          "card_number": "072/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#072/120",
+            "en": "#072/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/72.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0073",
+          "card_number": "073/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#073/120",
+            "en": "#073/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/73.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0074",
+          "card_number": "074/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#074/120",
+            "en": "#074/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/74.jpeg?raw=true",
+          "market_price": 1.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0075",
+          "card_number": "075/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#075/120",
+            "en": "#075/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/75.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0076",
+          "card_number": "076/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#076/120",
+            "en": "#076/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/76.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0077",
+          "card_number": "077/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#077/120",
+            "en": "#077/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/77.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0078",
+          "card_number": "078/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#078/120",
+            "en": "#078/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/78.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0079",
+          "card_number": "079/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#079/120",
+            "en": "#079/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/79.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0080",
+          "card_number": "080/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#080/120",
+            "en": "#080/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/80.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0081",
+          "card_number": "081/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#081/120",
+            "en": "#081/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/81.jpeg?raw=true",
+          "market_price": 1.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0082",
+          "card_number": "082/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#082/120",
+            "en": "#082/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/82.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0083",
+          "card_number": "083/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#083/120",
+            "en": "#083/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/83.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0084",
+          "card_number": "084/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#084/120",
+            "en": "#084/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/84.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0085",
+          "card_number": "085/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#085/120",
+            "en": "#085/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/85.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0086",
+          "card_number": "086/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#086/120",
+            "en": "#086/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/86.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0087",
+          "card_number": "087/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#087/120",
+            "en": "#087/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/87.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0088",
+          "card_number": "088/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#088/120",
+            "en": "#088/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/88.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0089",
+          "card_number": "089/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#089/120",
+            "en": "#089/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/89.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0090",
+          "card_number": "090/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#090/120",
+            "en": "#090/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/90.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0091",
+          "card_number": "091/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#091/120",
+            "en": "#091/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/91.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0092",
+          "card_number": "092/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#092/120",
+            "en": "#092/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/92.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0093",
+          "card_number": "093/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#093/120",
+            "en": "#093/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/93.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0094",
+          "card_number": "094/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#094/120",
+            "en": "#094/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/94.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0095",
+          "card_number": "095/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#095/120",
+            "en": "#095/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/95.jpeg?raw=true",
+          "market_price": 1.8
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0096",
+          "card_number": "096/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#096/120",
+            "en": "#096/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/96.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0097",
+          "card_number": "097/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#097/120",
+            "en": "#097/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/97.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0098",
+          "card_number": "098/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#098/120",
+            "en": "#098/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/98.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0099",
+          "card_number": "099/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#099/120",
+            "en": "#099/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/99.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0100",
+          "card_number": "100/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#100/120",
+            "en": "#100/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/100.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0101",
+          "card_number": "101/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#101/120",
+            "en": "#101/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/101.jpeg?raw=true",
+          "market_price": 1.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0102",
+          "card_number": "102/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#102/120",
+            "en": "#102/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/102.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0103",
+          "card_number": "103/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#103/120",
+            "en": "#103/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/103.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0104",
+          "card_number": "104/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#104/120",
+            "en": "#104/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/104.jpeg?raw=true",
+          "market_price": 1.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0105",
+          "card_number": "105/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#105/120",
+            "en": "#105/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/105.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0106",
+          "card_number": "106/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#106/120",
+            "en": "#106/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/106.jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0107",
+          "card_number": "107/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#107/120",
+            "en": "#107/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/107.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0108",
+          "card_number": "108/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#108/120",
+            "en": "#108/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/108.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0109",
+          "card_number": "109/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#109/120",
+            "en": "#109/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/109.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0110",
+          "card_number": "110/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#110/120",
+            "en": "#110/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/110.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0111",
+          "card_number": "111/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#111/120",
+            "en": "#111/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/111.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0112",
+          "card_number": "112/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#112/120",
+            "en": "#112/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/112.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0113",
+          "card_number": "113/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#113/120",
+            "en": "#113/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/113.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0114",
+          "card_number": "114/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#114/120",
+            "en": "#114/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/114.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0115",
+          "card_number": "115/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#115/120",
+            "en": "#115/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/115.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0116",
+          "card_number": "116/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#116/120",
+            "en": "#116/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/116.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0117",
+          "card_number": "117/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#117/120",
+            "en": "#117/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/117.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0118",
+          "card_number": "118/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#118/120",
+            "en": "#118/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/118.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0119",
+          "card_number": "119/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#119/120",
+            "en": "#119/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/119.jpeg?raw=true",
+          "market_price": 0.5
+        },
+        {
+          "id": "dragon-ball-dragon-ball-z-serie-1-mxq75p5w-0120",
+          "card_number": "120/120",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#120/120",
+            "en": "#120/120"
+          },
+          "image_url": "https://github.com/Perplera82/DRAGON_BALL_Z_SERIE_1/blob/main/120.jpeg?raw=true",
+          "market_price": 0.5
+        }
+      ]
+    }
+  ]
+}
