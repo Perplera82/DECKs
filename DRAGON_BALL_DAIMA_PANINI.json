@@ -1,0 +1,2526 @@
+{
+  "catalogVersion": 1,
+  "sets": [
+    {
+      "id": "dragon-ball-daima-panini-mxp33g39",
+      "game_id": "dragon-ball",
+      "code": "DAIMA ",
+      "release_date": "2026-12-15",
+      "names": {
+        "pt-PT": "Daima (Panini)",
+        "en": "Daima (Panini)"
+      },
+      "cards": [
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0001",
+          "card_number": "001/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#001/207",
+            "en": "#001/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/1-wlzro1.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0002",
+          "card_number": "002/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#002/207",
+            "en": "#002/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0003",
+          "card_number": "003/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#003/207",
+            "en": "#003/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0004",
+          "card_number": "004/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#004/207",
+            "en": "#004/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0005",
+          "card_number": "005/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#005/207",
+            "en": "#005/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/5-wvs3rd.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0006",
+          "card_number": "006/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#006/207",
+            "en": "#006/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0007",
+          "card_number": "007/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#007/207",
+            "en": "#007/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/7-h65m0e.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0008",
+          "card_number": "008/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#008/207",
+            "en": "#008/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0009",
+          "card_number": "009/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#009/207",
+            "en": "#009/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0010",
+          "card_number": "010/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#010/207",
+            "en": "#010/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0011",
+          "card_number": "011/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#011/207",
+            "en": "#011/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0012",
+          "card_number": "012/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#012/207",
+            "en": "#012/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0013",
+          "card_number": "013/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#013/207",
+            "en": "#013/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0014",
+          "card_number": "014/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#014/207",
+            "en": "#014/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0015",
+          "card_number": "015/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#015/207",
+            "en": "#015/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0016",
+          "card_number": "016/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#016/207",
+            "en": "#016/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0017",
+          "card_number": "017/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#017/207",
+            "en": "#017/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0018",
+          "card_number": "018/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#018/207",
+            "en": "#018/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0019",
+          "card_number": "019/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#019/207",
+            "en": "#019/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/19-bhf4ga.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0020",
+          "card_number": "020/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#020/207",
+            "en": "#020/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0021",
+          "card_number": "021/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#021/207",
+            "en": "#021/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0022",
+          "card_number": "022/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#022/207",
+            "en": "#022/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0023",
+          "card_number": "023/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#023/207",
+            "en": "#023/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0024",
+          "card_number": "024/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#024/207",
+            "en": "#024/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0025",
+          "card_number": "025/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#025/207",
+            "en": "#025/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0026",
+          "card_number": "026/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#026/207",
+            "en": "#026/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0027",
+          "card_number": "027/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#027/207",
+            "en": "#027/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0028",
+          "card_number": "028/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#028/207",
+            "en": "#028/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/28-cs5ftd.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0029",
+          "card_number": "029/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#029/207",
+            "en": "#029/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0030",
+          "card_number": "030/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#030/207",
+            "en": "#030/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/30-k1ej17.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0031",
+          "card_number": "031/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#031/207",
+            "en": "#031/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/31-6hz0qr.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0032",
+          "card_number": "032/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#032/207",
+            "en": "#032/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0033",
+          "card_number": "033/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#033/207",
+            "en": "#033/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/33-yewylf.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0034",
+          "card_number": "034/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#034/207",
+            "en": "#034/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0035",
+          "card_number": "035/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#035/207",
+            "en": "#035/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0036",
+          "card_number": "036/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#036/207",
+            "en": "#036/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0037",
+          "card_number": "037/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#037/207",
+            "en": "#037/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0038",
+          "card_number": "038/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#038/207",
+            "en": "#038/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0039",
+          "card_number": "039/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#039/207",
+            "en": "#039/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0040",
+          "card_number": "040/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#040/207",
+            "en": "#040/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0041",
+          "card_number": "041/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#041/207",
+            "en": "#041/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0042",
+          "card_number": "042/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#042/207",
+            "en": "#042/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0043",
+          "card_number": "043/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#043/207",
+            "en": "#043/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0044",
+          "card_number": "044/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#044/207",
+            "en": "#044/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0045",
+          "card_number": "045/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#045/207",
+            "en": "#045/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0046",
+          "card_number": "046/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#046/207",
+            "en": "#046/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0047",
+          "card_number": "047/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#047/207",
+            "en": "#047/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0048",
+          "card_number": "048/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#048/207",
+            "en": "#048/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0049",
+          "card_number": "049/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#049/207",
+            "en": "#049/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0050",
+          "card_number": "050/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#050/207",
+            "en": "#050/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0051",
+          "card_number": "051/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#051/207",
+            "en": "#051/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0052",
+          "card_number": "052/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#052/207",
+            "en": "#052/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0053",
+          "card_number": "053/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#053/207",
+            "en": "#053/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0054",
+          "card_number": "054/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#054/207",
+            "en": "#054/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0055",
+          "card_number": "055/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#055/207",
+            "en": "#055/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/55-uxujxf.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0056",
+          "card_number": "056/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#056/207",
+            "en": "#056/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/56-hy3zvr.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0057",
+          "card_number": "057/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#057/207",
+            "en": "#057/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0058",
+          "card_number": "058/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#058/207",
+            "en": "#058/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0059",
+          "card_number": "059/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#059/207",
+            "en": "#059/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0060",
+          "card_number": "060/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#060/207",
+            "en": "#060/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0061",
+          "card_number": "061/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#061/207",
+            "en": "#061/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0062",
+          "card_number": "062/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#062/207",
+            "en": "#062/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0063",
+          "card_number": "063/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#063/207",
+            "en": "#063/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/63-h0c4in.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0064",
+          "card_number": "064/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#064/207",
+            "en": "#064/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0065",
+          "card_number": "065/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#065/207",
+            "en": "#065/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0066",
+          "card_number": "066/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#066/207",
+            "en": "#066/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0067",
+          "card_number": "067/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#067/207",
+            "en": "#067/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0068",
+          "card_number": "068/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#068/207",
+            "en": "#068/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0069",
+          "card_number": "069/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#069/207",
+            "en": "#069/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0070",
+          "card_number": "070/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#070/207",
+            "en": "#070/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0071",
+          "card_number": "071/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#071/207",
+            "en": "#071/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0072",
+          "card_number": "072/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#072/207",
+            "en": "#072/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0073",
+          "card_number": "073/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#073/207",
+            "en": "#073/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0074",
+          "card_number": "074/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#074/207",
+            "en": "#074/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0075",
+          "card_number": "075/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#075/207",
+            "en": "#075/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0076",
+          "card_number": "076/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#076/207",
+            "en": "#076/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0077",
+          "card_number": "077/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#077/207",
+            "en": "#077/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0078",
+          "card_number": "078/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#078/207",
+            "en": "#078/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0079",
+          "card_number": "079/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#079/207",
+            "en": "#079/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/79-i3gl91.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0080",
+          "card_number": "080/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#080/207",
+            "en": "#080/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0081",
+          "card_number": "081/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#081/207",
+            "en": "#081/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0082",
+          "card_number": "082/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#082/207",
+            "en": "#082/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/82-halddx.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0083",
+          "card_number": "083/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#083/207",
+            "en": "#083/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0084",
+          "card_number": "084/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#084/207",
+            "en": "#084/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/base-cards/84-gas9se.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0085",
+          "card_number": "085/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#085/207",
+            "en": "#085/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0086",
+          "card_number": "086/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#086/207",
+            "en": "#086/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0087",
+          "card_number": "087/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#087/207",
+            "en": "#087/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0088",
+          "card_number": "088/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#088/207",
+            "en": "#088/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0089",
+          "card_number": "089/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#089/207",
+            "en": "#089/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0090",
+          "card_number": "090/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#090/207",
+            "en": "#090/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0091",
+          "card_number": "091/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#091/207",
+            "en": "#091/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0092",
+          "card_number": "092/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#092/207",
+            "en": "#092/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0093",
+          "card_number": "093/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#093/207",
+            "en": "#093/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0094",
+          "card_number": "094/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#094/207",
+            "en": "#094/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0095",
+          "card_number": "095/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#095/207",
+            "en": "#095/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0096",
+          "card_number": "096/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#096/207",
+            "en": "#096/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0097",
+          "card_number": "097/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#097/207",
+            "en": "#097/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0098",
+          "card_number": "098/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#098/207",
+            "en": "#098/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0099",
+          "card_number": "099/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#099/207",
+            "en": "#099/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0100",
+          "card_number": "100/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#100/207",
+            "en": "#100/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0101",
+          "card_number": "101/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#101/207",
+            "en": "#101/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/puzzle-cards/101-z1q999.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0102",
+          "card_number": "102/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#102/207",
+            "en": "#102/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0103",
+          "card_number": "103/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#103/207",
+            "en": "#103/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0104",
+          "card_number": "104/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#104/207",
+            "en": "#104/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0105",
+          "card_number": "105/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#105/207",
+            "en": "#105/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0106",
+          "card_number": "106/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#106/207",
+            "en": "#106/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0107",
+          "card_number": "107/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#107/207",
+            "en": "#107/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0108",
+          "card_number": "108/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#108/207",
+            "en": "#108/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0109",
+          "card_number": "109/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#109/207",
+            "en": "#109/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0110",
+          "card_number": "110/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#110/207",
+            "en": "#110/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0111",
+          "card_number": "111/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#111/207",
+            "en": "#111/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0112",
+          "card_number": "112/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#112/207",
+            "en": "#112/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0113",
+          "card_number": "113/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#113/207",
+            "en": "#113/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0114",
+          "card_number": "114/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#114/207",
+            "en": "#114/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/puzzle-cards/114-grye1v.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0115",
+          "card_number": "115/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#115/207",
+            "en": "#115/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0116",
+          "card_number": "116/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#116/207",
+            "en": "#116/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0117",
+          "card_number": "117/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#117/207",
+            "en": "#117/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0118",
+          "card_number": "118/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#118/207",
+            "en": "#118/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0119",
+          "card_number": "119/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#119/207",
+            "en": "#119/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0120",
+          "card_number": "120/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#120/207",
+            "en": "#120/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0121",
+          "card_number": "121/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#121/207",
+            "en": "#121/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0122",
+          "card_number": "122/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#122/207",
+            "en": "#122/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0123",
+          "card_number": "123/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#123/207",
+            "en": "#123/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0124",
+          "card_number": "124/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#124/207",
+            "en": "#124/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0125",
+          "card_number": "125/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#125/207",
+            "en": "#125/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/puzzle-cards/125-eejhc7.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0126",
+          "card_number": "126/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#126/207",
+            "en": "#126/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0127",
+          "card_number": "127/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#127/207",
+            "en": "#127/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0128",
+          "card_number": "128/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#128/207",
+            "en": "#128/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0129",
+          "card_number": "129/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#129/207",
+            "en": "#129/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0130",
+          "card_number": "130/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#130/207",
+            "en": "#130/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0131",
+          "card_number": "131/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#131/207",
+            "en": "#131/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0132",
+          "card_number": "132/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#132/207",
+            "en": "#132/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/puzzle-cards/132-yogozn.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0133",
+          "card_number": "133/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#133/207",
+            "en": "#133/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0134",
+          "card_number": "134/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#134/207",
+            "en": "#134/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0135",
+          "card_number": "135/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#135/207",
+            "en": "#135/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0136",
+          "card_number": "136/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#136/207",
+            "en": "#136/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0137",
+          "card_number": "137/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#137/207",
+            "en": "#137/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0138",
+          "card_number": "138/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#138/207",
+            "en": "#138/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0139",
+          "card_number": "139/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#139/207",
+            "en": "#139/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0140",
+          "card_number": "140/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#140/207",
+            "en": "#140/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0141",
+          "card_number": "141/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#141/207",
+            "en": "#141/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0142",
+          "card_number": "142/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#142/207",
+            "en": "#142/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0143",
+          "card_number": "143/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#143/207",
+            "en": "#143/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0144",
+          "card_number": "144/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#144/207",
+            "en": "#144/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0145",
+          "card_number": "145/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#145/207",
+            "en": "#145/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0146",
+          "card_number": "146/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#146/207",
+            "en": "#146/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0147",
+          "card_number": "147/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#147/207",
+            "en": "#147/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0148",
+          "card_number": "148/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#148/207",
+            "en": "#148/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0149",
+          "card_number": "149/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#149/207",
+            "en": "#149/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0150",
+          "card_number": "150/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#150/207",
+            "en": "#150/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0151",
+          "card_number": "151/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#151/207",
+            "en": "#151/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0152",
+          "card_number": "152/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#152/207",
+            "en": "#152/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0153",
+          "card_number": "153/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#153/207",
+            "en": "#153/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0154",
+          "card_number": "154/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#154/207",
+            "en": "#154/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0155",
+          "card_number": "155/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#155/207",
+            "en": "#155/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0156",
+          "card_number": "156/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#156/207",
+            "en": "#156/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0157",
+          "card_number": "157/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#157/207",
+            "en": "#157/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0158",
+          "card_number": "158/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#158/207",
+            "en": "#158/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0159",
+          "card_number": "159/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#159/207",
+            "en": "#159/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0160",
+          "card_number": "160/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#160/207",
+            "en": "#160/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/episode-highlight-cards/160-mem7h2.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0161",
+          "card_number": "161/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#161/207",
+            "en": "#161/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0162",
+          "card_number": "162/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#162/207",
+            "en": "#162/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/episode-highlight-cards/162-pziycw.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0163",
+          "card_number": "163/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#163/207",
+            "en": "#163/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0164",
+          "card_number": "164/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#164/207",
+            "en": "#164/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0165",
+          "card_number": "165/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#165/207",
+            "en": "#165/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0166",
+          "card_number": "166/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#166/207",
+            "en": "#166/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0167",
+          "card_number": "167/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#167/207",
+            "en": "#167/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0168",
+          "card_number": "168/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#168/207",
+            "en": "#168/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/episode-highlight-cards/168-moonfb.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0169",
+          "card_number": "169/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#169/207",
+            "en": "#169/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0170",
+          "card_number": "170/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#170/207",
+            "en": "#170/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0171",
+          "card_number": "171/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#171/207",
+            "en": "#171/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0172",
+          "card_number": "172/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#172/207",
+            "en": "#172/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0173",
+          "card_number": "173/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#173/207",
+            "en": "#173/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0174",
+          "card_number": "174/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#174/207",
+            "en": "#174/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0175",
+          "card_number": "175/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#175/207",
+            "en": "#175/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0176",
+          "card_number": "176/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#176/207",
+            "en": "#176/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0177",
+          "card_number": "177/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#177/207",
+            "en": "#177/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0178",
+          "card_number": "178/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#178/207",
+            "en": "#178/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0179",
+          "card_number": "179/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#179/207",
+            "en": "#179/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0180",
+          "card_number": "180/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#180/207",
+            "en": "#180/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0181",
+          "card_number": "181/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#181/207",
+            "en": "#181/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0182",
+          "card_number": "182/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#182/207",
+            "en": "#182/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0183",
+          "card_number": "183/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#183/207",
+            "en": "#183/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0184",
+          "card_number": "184/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#184/207",
+            "en": "#184/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/episode-highlight-cards/184-rtkfbw.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0185",
+          "card_number": "185/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#185/207",
+            "en": "#185/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/episode-highlight-cards/185-uij8tv.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0186",
+          "card_number": "186/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#186/207",
+            "en": "#186/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0187",
+          "card_number": "187/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#187/207",
+            "en": "#187/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0188",
+          "card_number": "188/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#188/207",
+            "en": "#188/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0189",
+          "card_number": "189/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#189/207",
+            "en": "#189/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0190",
+          "card_number": "190/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#190/207",
+            "en": "#190/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0191",
+          "card_number": "191/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#191/207",
+            "en": "#191/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0192",
+          "card_number": "192/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#192/207",
+            "en": "#192/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0193",
+          "card_number": "193/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#193/207",
+            "en": "#193/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0194",
+          "card_number": "194/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#194/207",
+            "en": "#194/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0195",
+          "card_number": "195/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#195/207",
+            "en": "#195/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0196",
+          "card_number": "196/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#196/207",
+            "en": "#196/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0197",
+          "card_number": "197/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#197/207",
+            "en": "#197/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0198",
+          "card_number": "198/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#198/207",
+            "en": "#198/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/episode-highlight-cards/198-cghqzn.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0199",
+          "card_number": "199/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#199/207",
+            "en": "#199/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0200",
+          "card_number": "200/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#200/207",
+            "en": "#200/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0201",
+          "card_number": "201/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#201/207",
+            "en": "#201/207"
+          },
+          "image_url": "https://www.cromos.pt/storage/uploads/stickers/98/lenticular-cards/201-jdztn3.jpg"
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0202",
+          "card_number": "202/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#202/207",
+            "en": "#202/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0203",
+          "card_number": "203/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#203/207",
+            "en": "#203/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0204",
+          "card_number": "204/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#204/207",
+            "en": "#204/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0205",
+          "card_number": "205/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#205/207",
+            "en": "#205/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0206",
+          "card_number": "206/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#206/207",
+            "en": "#206/207"
+          }
+        },
+        {
+          "id": "dragon-ball-daima-panini-mxp33g39-0207",
+          "card_number": "207/207",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#207/207",
+            "en": "#207/207"
+          }
+        }
+      ]
+    }
+  ]
+}
