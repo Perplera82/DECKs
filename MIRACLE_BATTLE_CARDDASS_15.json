@@ -1,0 +1,719 @@
+{
+  "catalogVersion": 1,
+  "sets": [
+    {
+      "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm",
+      "game_id": "dragon-ball",
+      "code": "MIRACL",
+      "release_date": "2026-12-27",
+      "names": {
+        "pt-PT": "Miracle Battle Carddass 15",
+        "en": "Miracle Battle Carddass 15"
+      },
+      "cards": [
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0001",
+          "card_number": "001/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#001/054",
+            "en": "#001/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (1).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0002",
+          "card_number": "002/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#002/054",
+            "en": "#002/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (2).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0003",
+          "card_number": "003/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#003/054",
+            "en": "#003/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (3).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0004",
+          "card_number": "004/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#004/054",
+            "en": "#004/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (4).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0005",
+          "card_number": "005/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#005/054",
+            "en": "#005/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (5).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0006",
+          "card_number": "006/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#006/054",
+            "en": "#006/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (6).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0007",
+          "card_number": "007/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#007/054",
+            "en": "#007/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (7).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0008",
+          "card_number": "008/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#008/054",
+            "en": "#008/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (8).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0009",
+          "card_number": "009/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#009/054",
+            "en": "#009/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (9).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0010",
+          "card_number": "010/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#010/054",
+            "en": "#010/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (10).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0011",
+          "card_number": "011/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#011/054",
+            "en": "#011/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (11).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0012",
+          "card_number": "012/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#012/054",
+            "en": "#012/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (12).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0013",
+          "card_number": "013/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#013/054",
+            "en": "#013/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (13).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0014",
+          "card_number": "014/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#014/054",
+            "en": "#014/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (14).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0015",
+          "card_number": "015/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#015/054",
+            "en": "#015/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (15).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0016",
+          "card_number": "016/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#016/054",
+            "en": "#016/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (16).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0017",
+          "card_number": "017/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#017/054",
+            "en": "#017/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (17).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0018",
+          "card_number": "018/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#018/054",
+            "en": "#018/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (18).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0019",
+          "card_number": "019/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#019/054",
+            "en": "#019/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (19).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0020",
+          "card_number": "020/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#020/054",
+            "en": "#020/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (20).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0021",
+          "card_number": "021/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#021/054",
+            "en": "#021/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (21).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0022",
+          "card_number": "022/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#022/054",
+            "en": "#022/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (22).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0023",
+          "card_number": "023/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#023/054",
+            "en": "#023/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (23).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0024",
+          "card_number": "024/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#024/054",
+            "en": "#024/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (24).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0025",
+          "card_number": "025/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#025/054",
+            "en": "#025/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (25).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0026",
+          "card_number": "026/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#026/054",
+            "en": "#026/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (26).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0027",
+          "card_number": "027/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#027/054",
+            "en": "#027/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (27).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0028",
+          "card_number": "028/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#028/054",
+            "en": "#028/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (28).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0029",
+          "card_number": "029/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#029/054",
+            "en": "#029/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (29).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0030",
+          "card_number": "030/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#030/054",
+            "en": "#030/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (30).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0031",
+          "card_number": "031/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#031/054",
+            "en": "#031/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (31).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0032",
+          "card_number": "032/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#032/054",
+            "en": "#032/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (32).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0033",
+          "card_number": "033/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#033/054",
+            "en": "#033/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (33).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0034",
+          "card_number": "034/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#034/054",
+            "en": "#034/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (34).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0035",
+          "card_number": "035/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#035/054",
+            "en": "#035/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (35).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0036",
+          "card_number": "036/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#036/054",
+            "en": "#036/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (36).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0037",
+          "card_number": "037/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#037/054",
+            "en": "#037/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (37).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0038",
+          "card_number": "038/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#038/054",
+            "en": "#038/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (38).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0039",
+          "card_number": "039/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#039/054",
+            "en": "#039/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (39).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0040",
+          "card_number": "040/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#040/054",
+            "en": "#040/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (40).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0041",
+          "card_number": "041/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#041/054",
+            "en": "#041/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (41).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0042",
+          "card_number": "042/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#042/054",
+            "en": "#042/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (42).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0043",
+          "card_number": "043/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#043/054",
+            "en": "#043/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (43).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0044",
+          "card_number": "044/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#044/054",
+            "en": "#044/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (44).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0045",
+          "card_number": "045/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#045/054",
+            "en": "#045/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (45).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0046",
+          "card_number": "046/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#046/054",
+            "en": "#046/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (46).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0047",
+          "card_number": "047/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#047/054",
+            "en": "#047/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (47).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0048",
+          "card_number": "048/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#048/054",
+            "en": "#048/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (48).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0049",
+          "card_number": "049/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#049/054",
+            "en": "#049/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (49).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0050",
+          "card_number": "050/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#050/054",
+            "en": "#050/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (50).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0051",
+          "card_number": "051/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#051/054",
+            "en": "#051/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (51).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0052",
+          "card_number": "052/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#052/054",
+            "en": "#052/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (52).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0053",
+          "card_number": "053/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#053/054",
+            "en": "#053/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (53).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-miracle-battle-carddass-15-my5qlxqm-0054",
+          "card_number": "054/054",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#054/054",
+            "en": "#054/054"
+          },
+          "image_url": "https://github.com/Perplera82/MIRACLE_BATTLE_CARDDASS_15/blob/main/MIRACLE_BATTLE_CARDDASS_15 (54).jpeg?raw=true"
+        }
+      ]
+    }
+  ]
+}

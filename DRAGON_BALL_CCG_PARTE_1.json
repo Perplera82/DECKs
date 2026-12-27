@@ -1,0 +1,1760 @@
+{
+  "catalogVersion": 1,
+  "sets": [
+    {
+      "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r",
+      "game_id": "dragon-ball",
+      "code": "DRAGON",
+      "release_date": "2026-12-27",
+      "names": {
+        "pt-PT": "Dragon Ball CCG Part 1(2003)",
+        "en": "Dragon Ball CCG Part 1(2003)"
+      },
+      "cards": [
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0001",
+          "card_number": "001/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#001/134",
+            "en": "#001/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(1).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0002",
+          "card_number": "002/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#002/134",
+            "en": "#002/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(2).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0003",
+          "card_number": "003/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#003/134",
+            "en": "#003/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(3).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0004",
+          "card_number": "004/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#004/134",
+            "en": "#004/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(4).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0005",
+          "card_number": "005/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#005/134",
+            "en": "#005/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(5).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0006",
+          "card_number": "006/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#006/134",
+            "en": "#006/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(6).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0007",
+          "card_number": "007/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#007/134",
+            "en": "#007/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(7).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0008",
+          "card_number": "008/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#008/134",
+            "en": "#008/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(8).jpeg?raw=true",
+          "market_price": 10
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0009",
+          "card_number": "009/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#009/134",
+            "en": "#009/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(9).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0010",
+          "card_number": "010/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#010/134",
+            "en": "#010/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(10).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0011",
+          "card_number": "011/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#011/134",
+            "en": "#011/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(11).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0012",
+          "card_number": "012/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#012/134",
+            "en": "#012/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(12).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0013",
+          "card_number": "013/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#013/134",
+            "en": "#013/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(13).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0014",
+          "card_number": "014/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#014/134",
+            "en": "#014/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(14).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0015",
+          "card_number": "015/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#015/134",
+            "en": "#015/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(15).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0016",
+          "card_number": "016/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#016/134",
+            "en": "#016/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(16).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0017",
+          "card_number": "017/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#017/134",
+            "en": "#017/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(17).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0018",
+          "card_number": "018/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#018/134",
+            "en": "#018/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(18).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0019",
+          "card_number": "019/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#019/134",
+            "en": "#019/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(19).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0020",
+          "card_number": "020/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#020/134",
+            "en": "#020/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(20).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0021",
+          "card_number": "021/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#021/134",
+            "en": "#021/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(21).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0022",
+          "card_number": "022/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#022/134",
+            "en": "#022/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(22).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0023",
+          "card_number": "023/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#023/134",
+            "en": "#023/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(23).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0024",
+          "card_number": "024/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#024/134",
+            "en": "#024/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(24).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0025",
+          "card_number": "025/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#025/134",
+            "en": "#025/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(25).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0026",
+          "card_number": "026/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#026/134",
+            "en": "#026/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(26).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0027",
+          "card_number": "027/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#027/134",
+            "en": "#027/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(27).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0028",
+          "card_number": "028/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#028/134",
+            "en": "#028/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(28).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0029",
+          "card_number": "029/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#029/134",
+            "en": "#029/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(29).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0030",
+          "card_number": "030/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#030/134",
+            "en": "#030/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(30).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0031",
+          "card_number": "031/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#031/134",
+            "en": "#031/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(31).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0032",
+          "card_number": "032/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#032/134",
+            "en": "#032/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(32).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0033",
+          "card_number": "033/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#033/134",
+            "en": "#033/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(33).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0034",
+          "card_number": "034/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#034/134",
+            "en": "#034/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(34).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0035",
+          "card_number": "035/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#035/134",
+            "en": "#035/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(35).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0036",
+          "card_number": "036/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#036/134",
+            "en": "#036/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(36).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0037",
+          "card_number": "037/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#037/134",
+            "en": "#037/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(37).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0038",
+          "card_number": "038/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#038/134",
+            "en": "#038/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(38).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0039",
+          "card_number": "039/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#039/134",
+            "en": "#039/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(39).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0040",
+          "card_number": "040/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#040/134",
+            "en": "#040/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(40).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0041",
+          "card_number": "041/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#041/134",
+            "en": "#041/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(41).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0042",
+          "card_number": "042/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#042/134",
+            "en": "#042/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(42).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0043",
+          "card_number": "043/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#043/134",
+            "en": "#043/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(43).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0044",
+          "card_number": "044/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#044/134",
+            "en": "#044/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(44).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0045",
+          "card_number": "045/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#045/134",
+            "en": "#045/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(45).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0046",
+          "card_number": "046/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#046/134",
+            "en": "#046/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(46).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0047",
+          "card_number": "047/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#047/134",
+            "en": "#047/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(47).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0048",
+          "card_number": "048/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#048/134",
+            "en": "#048/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(48).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0049",
+          "card_number": "049/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#049/134",
+            "en": "#049/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(49).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0050",
+          "card_number": "050/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#050/134",
+            "en": "#050/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(50).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0051",
+          "card_number": "051/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#051/134",
+            "en": "#051/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(51).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0052",
+          "card_number": "052/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#052/134",
+            "en": "#052/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(52).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0053",
+          "card_number": "053/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#053/134",
+            "en": "#053/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(53).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0054",
+          "card_number": "054/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#054/134",
+            "en": "#054/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(54).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0055",
+          "card_number": "055/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#055/134",
+            "en": "#055/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(55).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0056",
+          "card_number": "056/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#056/134",
+            "en": "#056/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(56).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0057",
+          "card_number": "057/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#057/134",
+            "en": "#057/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(57).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0058",
+          "card_number": "058/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#058/134",
+            "en": "#058/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(58).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0059",
+          "card_number": "059/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#059/134",
+            "en": "#059/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(59).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0060",
+          "card_number": "060/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#060/134",
+            "en": "#060/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(60).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0061",
+          "card_number": "061/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#061/134",
+            "en": "#061/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(61).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0062",
+          "card_number": "062/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#062/134",
+            "en": "#062/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(62).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0063",
+          "card_number": "063/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#063/134",
+            "en": "#063/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(63).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0064",
+          "card_number": "064/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#064/134",
+            "en": "#064/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(64).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0065",
+          "card_number": "065/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#065/134",
+            "en": "#065/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(65).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0066",
+          "card_number": "066/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#066/134",
+            "en": "#066/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(66).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0067",
+          "card_number": "067/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#067/134",
+            "en": "#067/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(67).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0068",
+          "card_number": "068/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#068/134",
+            "en": "#068/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(68).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0069",
+          "card_number": "069/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#069/134",
+            "en": "#069/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(69).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0070",
+          "card_number": "070/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#070/134",
+            "en": "#070/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(70).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0071",
+          "card_number": "071/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#071/134",
+            "en": "#071/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(71).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0072",
+          "card_number": "072/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#072/134",
+            "en": "#072/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(72).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0073",
+          "card_number": "073/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#073/134",
+            "en": "#073/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(73).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0074",
+          "card_number": "074/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#074/134",
+            "en": "#074/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(74).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0075",
+          "card_number": "075/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#075/134",
+            "en": "#075/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(75).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0076",
+          "card_number": "076/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#076/134",
+            "en": "#076/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(76).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0077",
+          "card_number": "077/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#077/134",
+            "en": "#077/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(77).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0078",
+          "card_number": "078/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#078/134",
+            "en": "#078/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(78).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0079",
+          "card_number": "079/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#079/134",
+            "en": "#079/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(79).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0080",
+          "card_number": "080/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#080/134",
+            "en": "#080/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(80).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0081",
+          "card_number": "081/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#081/134",
+            "en": "#081/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(81).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0082",
+          "card_number": "082/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#082/134",
+            "en": "#082/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(82).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0083",
+          "card_number": "083/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#083/134",
+            "en": "#083/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(83).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0084",
+          "card_number": "084/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#084/134",
+            "en": "#084/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(84).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0085",
+          "card_number": "085/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#085/134",
+            "en": "#085/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(85).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0086",
+          "card_number": "086/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#086/134",
+            "en": "#086/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(86).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0087",
+          "card_number": "087/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#087/134",
+            "en": "#087/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(87).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0088",
+          "card_number": "088/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#088/134",
+            "en": "#088/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(88).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0089",
+          "card_number": "089/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#089/134",
+            "en": "#089/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(89).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0090",
+          "card_number": "090/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#090/134",
+            "en": "#090/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(90).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0091",
+          "card_number": "091/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#091/134",
+            "en": "#091/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(91).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0092",
+          "card_number": "092/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#092/134",
+            "en": "#092/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(92).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0093",
+          "card_number": "093/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#093/134",
+            "en": "#093/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(93).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0094",
+          "card_number": "094/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#094/134",
+            "en": "#094/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(94).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0095",
+          "card_number": "095/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#095/134",
+            "en": "#095/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(95).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0096",
+          "card_number": "096/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#096/134",
+            "en": "#096/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(96).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0097",
+          "card_number": "097/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#097/134",
+            "en": "#097/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(97).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0098",
+          "card_number": "098/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#098/134",
+            "en": "#098/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(98).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0099",
+          "card_number": "099/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#099/134",
+            "en": "#099/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(99).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0100",
+          "card_number": "100/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#100/134",
+            "en": "#100/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(100).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0101",
+          "card_number": "101/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#101/134",
+            "en": "#101/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(101).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0102",
+          "card_number": "102/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#102/134",
+            "en": "#102/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(102).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0103",
+          "card_number": "103/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#103/134",
+            "en": "#103/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(103).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0104",
+          "card_number": "104/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#104/134",
+            "en": "#104/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(104).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0105",
+          "card_number": "105/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#105/134",
+            "en": "#105/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(105).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0106",
+          "card_number": "106/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#106/134",
+            "en": "#106/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(106).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0107",
+          "card_number": "107/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#107/134",
+            "en": "#107/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(107).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0108",
+          "card_number": "108/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#108/134",
+            "en": "#108/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(108).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0109",
+          "card_number": "109/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#109/134",
+            "en": "#109/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(109).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0110",
+          "card_number": "110/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#110/134",
+            "en": "#110/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(110).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0111",
+          "card_number": "111/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#111/134",
+            "en": "#111/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(111).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0112",
+          "card_number": "112/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#112/134",
+            "en": "#112/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(112).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0113",
+          "card_number": "113/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#113/134",
+            "en": "#113/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(113).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0114",
+          "card_number": "114/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#114/134",
+            "en": "#114/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(114).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0115",
+          "card_number": "115/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#115/134",
+            "en": "#115/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(115).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0116",
+          "card_number": "116/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#116/134",
+            "en": "#116/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(116).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0117",
+          "card_number": "117/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#117/134",
+            "en": "#117/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(117).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0118",
+          "card_number": "118/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#118/134",
+            "en": "#118/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(118).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0119",
+          "card_number": "119/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#119/134",
+            "en": "#119/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(119).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0120",
+          "card_number": "120/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#120/134",
+            "en": "#120/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(120).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0121",
+          "card_number": "121/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#121/134",
+            "en": "#121/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(121).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0122",
+          "card_number": "122/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#122/134",
+            "en": "#122/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(122).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0123",
+          "card_number": "123/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#123/134",
+            "en": "#123/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(123).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0124",
+          "card_number": "124/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#124/134",
+            "en": "#124/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(124).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0125",
+          "card_number": "125/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#125/134",
+            "en": "#125/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(125).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0126",
+          "card_number": "126/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#126/134",
+            "en": "#126/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(126).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0127",
+          "card_number": "127/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#127/134",
+            "en": "#127/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(127).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0128",
+          "card_number": "128/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#128/134",
+            "en": "#128/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(128).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0129",
+          "card_number": "129/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#129/134",
+            "en": "#129/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(129).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0130",
+          "card_number": "130/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#130/134",
+            "en": "#130/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(130).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0131",
+          "card_number": "131/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#131/134",
+            "en": "#131/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(131).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0132",
+          "card_number": "132/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#132/134",
+            "en": "#132/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(132).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0133",
+          "card_number": "133/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#133/134",
+            "en": "#133/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(133).jpeg?raw=true"
+        },
+        {
+          "id": "dragon-ball-dragon-ball-ccg-part-1-2003-my5vd06r-0134",
+          "card_number": "134/134",
+          "rarity_key": "common",
+          "variants": [
+            "normal"
+          ],
+          "names": {
+            "pt-PT": "#134/134",
+            "en": "#134/134"
+          },
+          "image_url": "https://github.com/Perplera82/CARD_GAME_PART_1/blob/main/CARD_GAME_PART_1%20(134).jpeg?raw=true"
+        }
+      ]
+    }
+  ]
+}
